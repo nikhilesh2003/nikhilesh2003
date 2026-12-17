@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="p3Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091e3a" />
+      <stop offset="50%" stop-color="#2f80ed" />
+      <stop offset="100%" stop-color="#56ccf2" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" rx="16" fill="#0b172a" />
+
+  <!-- Process Flow Header -->
+  <rect x="40" y="30" width="520" height="40" rx="8" fill="#1e293b" />
+  <text x="60" y="55" fill="#38bdf8" font-family="'Poppins', sans-serif" font-size="14" font-weight="bold">SAP EWM: End-to-End Warehouse Management Architecture</text>
+
+  <!-- Step 1: Inbound Receiving -->
+  <rect x="40" y="90" width="150" height="150" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2" />
+  <text x="55" y="125" fill="#38bdf8" font-family="'Poppins', sans-serif" font-size="14" font-weight="bold">1. Inbound (PO)</text>
+  <text x="55" y="150" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="12">• Goods Receipt (GR)</text>
+  <text x="55" y="172" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="12">• Putaway Strategies</text>
+  <text x="55" y="194" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="12">• Handling Units (HU)</text>
+  <text x="55" y="216" fill="#34d399" font-family="'Poppins', sans-serif" font-size="11" font-weight="bold">TAN / TAB Flows</text>
+
+  <!-- Flow Arrow -->
+  <path d="M195 165 L220 165" stroke="#38bdf8" stroke-width="3" marker-end="url(#arrow)" />
+
+  <!-- Step 2: Storage & Control -->
+  <rect x="225" y="90" width="150" height="150" rx="10" fill="#1e293b" stroke="#818cf8" stroke-width="2" />
+  <text x="240" y="125" fill="#818cf8" font-family="'Poppins', sans-serif" font-size="14" font-weight="bold">2. Storage / POSC</text>
+  <text x="240" y="150" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="12">• Fixed / Empty Bin</text>
+  <text x="240" y="172" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="12">• FIFO / FEFO</text>
+  <text x="240" y="194" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="12">• LOSC &amp; POSC</text>
+  <text x="240" y="216" fill="#818cf8" font-family="'Poppins', sans-serif" font-size="11" font-weight="bold">WT &amp; WO Execution</text>
+
+  <!-- Flow Arrow -->
+  <path d="M380 165 L405 165" stroke="#38bdf8" stroke-width="3" />
+
+  <!-- Step 3: Outbound & Dispatch -->
+  <rect x="410" y="90" width="150" height="150" rx="10" fill="#1e293b" stroke="#f472b6" stroke-width="2" />
+  <text x="425" y="125" fill="#f472b6" font-family="'Poppins', sans-serif" font-size="14" font-weight="bold">3. Outbound (SO)</text>
+  <text x="425" y="150" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="12">• Picking &amp; Packing</text>
+  <text x="425" y="172" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="12">• Sorting &amp; Loading</text>
+  <text x="425" y="194" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="12">• Truck Dispatch</text>
+  <text x="425" y="216" fill="#f472b6" font-family="'Poppins', sans-serif" font-size="11" font-weight="bold">Post Goods Issue (PGI)</text>
+
+  <!-- Project Banner -->
+  <rect x="40" y="265" width="520" height="95" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+  <text x="60" y="295" fill="#f8fafc" font-family="'Poppins', sans-serif" font-size="14" font-weight="bold">MEF Middle East Fuji Project — Chezzion Consulting</text>
+  <text x="60" y="320" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="12">Validated end-to-end inbound receiving, outbound delivery, HU packaging, RF scanner workflows,</text>
+  <text x="60" y="340" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="12">and comprehensive functional testing of supply chain business scenarios.</text>
+</svg>

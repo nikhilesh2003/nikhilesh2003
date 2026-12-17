@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preowned Cars Marketplace · B. Nikhilesh Reddy</title>
+  <meta name="description" content="A high-performance digital showroom and inventory management platform for certified pre-owned and luxury vehicles.">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/mahendra_styles.css">
+
+  <style>
+    :root {
+      --font-serif: "Inter Tight", system-ui, -apple-system, sans-serif;
+      --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+      --font-mono: "JetBrains Mono", monospace;
+    }
+    body {
+      font-family: var(--font-sans);
+      background-color: rgb(245 245 241);
+      color: rgb(11 11 12);
+      overflow-x: hidden;
+    }
+    .font-serif {
+      font-family: var(--font-serif) !important;
+    }
+    .font-mono {
+      font-family: var(--font-mono) !important;
+    }
+    .project-headline {
+      font-family: var(--font-serif) !important;
+      font-size: clamp(3rem, 9vw, 8rem) !important;
+      font-weight: 900 !important;
+      line-height: 0.88 !important;
+      letter-spacing: -0.06em !important;
+    }
+    [style*="opacity:0"], [style*="opacity: 0"] {
+      opacity: 1 !important;
+    }
+    [style*="translateY"] {
+      transform: none !important;
+    }
+  
+    /* Sleek Custom Scrollbar */
+    html {
+      scroll-behavior: smooth;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(11, 11, 12, 0.28) transparent;
+    }
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(11, 11, 12, 0.28);
+      border-radius: 9999px;
+      transition: background-color 0.2s ease;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #FF4A1C;
+    }
+
+  </style>
+</head>
+<body id="top" class="min-h-screen bg-paper text-ink selection:bg-brand-500 selection:text-white">
+
+  <!-- Header -->
+  <header class="fixed inset-x-0 top-0 z-40 transition-[background-color,border-color] duration-300 border-b border-transparent bg-paper/80 backdrop-blur-md">
+    <div class="shell flex h-16 items-center justify-between gap-6">
+      <a aria-label="Home" class="group flex items-center gap-3" href="/">
+        <span class="grid h-10 min-w-10 place-items-center rounded-full bg-ink px-2.5 text-sm font-serif font-black tracking-[-0.04em] text-paper transition duration-300 group-hover:rotate-[-8deg] group-hover:bg-brand-500 group-hover:text-white">
+          BNR
+        </span>
+      </a>
+      <nav class="flex items-center gap-6">
+        <a class="text-sm font-medium text-ink-2 hover:text-ink transition-colors" href="/#work">All work</a>
+        <a class="text-sm font-medium text-ink-2 hover:text-ink transition-colors" href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="pt-28 md:pt-36">
+    <article>
+      <header class="shell">
+        <a class="inline-flex items-center gap-1.5 text-sm text-ink-3 transition-colors hover:text-ink" href="/#work">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left h-4 w-4">
+            <path d="m12 19-7-7 7-7"></path>
+            <path d="M19 12H5"></path>
+          </svg>
+          All work
+        </a>
+        <div>
+          <p class="mt-10 font-mono text-xs uppercase tracking-[0.18em] text-brand-700">
+            IFLEON PLATFORM · 2026
+          </p>
+          <h1 class="project-headline mt-4 max-w-5xl text-[clamp(3rem,9vw,8rem)] font-serif font-black leading-[0.88] tracking-[-0.06em]">
+            Preowned Cars Marketplace<span class="text-brand-500">.</span>
+          </h1>
+          <p class="mt-8 max-w-2xl text-xl font-medium leading-relaxed text-ink-2 md:text-2xl">
+            A high-performance digital showroom and inventory management platform for certified pre-owned and luxury vehicles.
+          </p>
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a href="https://preowned-cars-marketplace.ifleon.com" target="_blank" rel="noopener noreferrer" class="btn-primary !px-6 !py-3 text-sm">Live Platform ↗</a>
+            <a href="https://github.com/nikhilesh2003/carzlync" target="_blank" rel="noopener noreferrer" class="btn-secondary !px-6 !py-3 text-sm flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>Source code</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Banner Container matching Screenshot 3 -->
+      <div class="shell mt-14">
+        <div class="aspect-[16/9] overflow-hidden rounded-[2rem] border border-line">
+          <div class="relative flex h-full w-full flex-col justify-between overflow-hidden p-6 md:p-12 bg-brand-500 text-white">
+            <p class="relative font-mono text-xs uppercase tracking-[0.18em] text-white/80">
+              IFLEON PLATFORM · 2026
+            </p>
+            <p class="relative max-w-[14ch] text-[clamp(2.5rem,6vw,5.5rem)] font-serif font-black leading-[0.88] tracking-[-0.055em]">
+              Preowned Cars Marketplace<span class="text-ink">.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content Grid -->
+      <div class="shell mt-16 grid gap-12 lg:grid-cols-[240px_1fr] lg:gap-16">
+        <aside class="lg:sticky lg:top-28 lg:self-start">
+          <h2 class="font-mono text-xs uppercase tracking-[0.18em] text-ink-3">Built with</h2>
+          <ul class="mt-4 flex flex-wrap gap-2">
+            <li class="chip text-xs bg-paper-3 px-3 py-1.5 rounded-full font-mono text-ink-2">Next.js 14</li><li class="chip text-xs bg-paper-3 px-3 py-1.5 rounded-full font-mono text-ink-2">TypeScript</li><li class="chip text-xs bg-paper-3 px-3 py-1.5 rounded-full font-mono text-ink-2">Tailwind CSS</li><li class="chip text-xs bg-paper-3 px-3 py-1.5 rounded-full font-mono text-ink-2">Supabase</li><li class="chip text-xs bg-paper-3 px-3 py-1.5 rounded-full font-mono text-ink-2">PostgreSQL</li><li class="chip text-xs bg-paper-3 px-3 py-1.5 rounded-full font-mono text-ink-2">Hostinger Cloud VPS</li>
+          </ul>
+        </aside>
+        <div class="min-w-0">
+          <div class="rich prose prose-lg max-w-3xl prose-headings:font-extrabold prose-headings:tracking-[-0.03em] prose-p:text-ink-2 prose-li:text-ink-2 prose-li:marker:text-brand-500 prose-a:text-brand-700 prose-strong:text-ink space-y-6">
+            <h2 class="text-3xl font-serif font-extrabold tracking-tight">What it does</h2>
+            <ul class="space-y-2 list-disc pl-5">
+              <li>Instant multi-facet inventory search: filter by brand, price bracket, fuel type, transmission, body type, and model year</li><li>Dedicated vehicle inspection and specification display with transparent odometer verification</li><li>Dealer inventory management dashboard with real-time stock status and image gallery uploads</li><li>Integrated test drive booking and automated inquiry routing via WhatsApp and direct lead submission</li><li>High-performance responsive UI optimized for sub-second mobile page loads and Core Web Vitals</li>
+            </ul>
+            <h2 class="text-3xl font-serif font-extrabold tracking-tight mt-10">How it&#x27;s built</h2>
+            <p class="leading-relaxed">
+              Engineered using Next.js 14 App Router and TypeScript with server-side rendering for lightning-fast catalog search. Styled with Tailwind CSS for pixel-perfect responsiveness across all screen sizes. Backed by Supabase (PostgreSQL) with Row-Level Security, and deployed on Hostinger Cloud VPS with an automated SSH/SFTP rollout pipeline.
+            </p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Next Project Banner -->
+    <nav aria-label="Next project" class="mt-28 bg-ink text-paper">
+      <a class="group shell flex items-center justify-between gap-6 py-16 md:py-24" href="/projects/self-drive-cars">
+        <span class="min-w-0">
+          <span class="font-mono text-xs uppercase tracking-[0.18em] text-paper/55">Next project</span>
+          <span class="mt-4 block text-[clamp(2.5rem,7vw,6rem)] font-serif font-black leading-[0.9] tracking-[-0.055em] transition-colors group-hover:text-brand-500">
+            Self Drive Cars
+          </span>
+        </span>
+        <span class="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-paper text-ink transition-transform duration-300 group-hover:rotate-45 md:h-20 md:w-20">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 7h10v10"></path><path d="M7 17 17 7"></path>
+          </svg>
+        </span>
+      </a>
+    </nav>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-line">
+    <div class="shell flex flex-col gap-6 py-10 text-sm text-ink-3 sm:flex-row sm:items-center sm:justify-between">
+      <p>© 2026 B. Nikhilesh Reddy. Built and hosted with <a href="https://ifleon.com/" target="_blank" rel="noopener noreferrer" class="font-medium text-ink-2 underline decoration-line-strong underline-offset-4 hover:text-brand-700">IFLEON</a>.</p>
+      <a href="#top" class="inline-flex items-center gap-1.5 self-start rounded-full border border-line-strong px-3.5 py-1.5 text-ink-2 transition hover:border-ink/30 hover:text-ink sm:self-auto">
+        Back to top ↑
+      </a>
+    </div>
+  </footer>
+</body>
+</html>

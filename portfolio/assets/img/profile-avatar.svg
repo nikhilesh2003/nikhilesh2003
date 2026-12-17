@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3c72" />
+      <stop offset="50%" stop-color="#2a5298" />
+      <stop offset="100%" stop-color="#0563bb" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00c6ff" />
+      <stop offset="100%" stop-color="#0072ff" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="500" rx="30" fill="url(#bgGrad)" />
+  
+  <!-- Subtle decorative rings -->
+  <circle cx="250" cy="250" r="210" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" />
+  <circle cx="250" cy="250" r="170" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="2" stroke-dasharray="8 6" />
+
+  <!-- Avatar Silhouette / Graphic -->
+  <g filter="url(#shadow)">
+    <!-- Base / Body -->
+    <path d="M120 450 C 130 350, 170 330, 250 330 C 330 330, 370 350, 380 450 Z" fill="#ffffff" opacity="0.95" />
+    <!-- Collar & Tie Detail -->
+    <path d="M220 330 L250 390 L280 330 Z" fill="#e0e8f5" />
+    <path d="M242 390 L258 390 L254 450 L246 450 Z" fill="#0563bb" />
+    
+    <!-- Head -->
+    <circle cx="250" cy="230" r="75" fill="#fdd9b5" />
+    <!-- Hair -->
+    <path d="M175 220 C 175 150, 210 135, 250 135 C 290 135, 325 150, 325 220 C 315 190, 290 170, 250 170 C 210 170, 185 190, 175 220 Z" fill="#2c2a29" />
+    <!-- Modern Tech Glasses -->
+    <rect x="205" y="215" width="38" height="24" rx="4" fill="none" stroke="#2c2a29" stroke-width="4" />
+    <rect x="257" y="215" width="38" height="24" rx="4" fill="none" stroke="#2c2a29" stroke-width="4" />
+    <line x1="243" y1="225" x2="257" y2="225" stroke="#2c2a29" stroke-width="4" />
+    <line x1="185" y1="222" x2="205" y2="225" stroke="#2c2a29" stroke-width="3" />
+    <line x1="295" y1="225" x2="315" y2="222" stroke="#2c2a29" stroke-width="3" />
+    <!-- Smile -->
+    <path d="M235 265 Q250 280 265 265" fill="none" stroke="#b26d48" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  <!-- Modern Badge / Title Pill -->
+  <g transform="translate(110, 410)">
+    <rect width="280" height="48" rx="24" fill="#ffffff" filter="url(#shadow)" />
+    <text x="140" y="30" text-anchor="middle" fill="#0563bb" font-family="'Poppins', sans-serif" font-weight="700" font-size="16" letter-spacing="1">B NIKHILESH REDDY</text>
+  </g>
+</svg>

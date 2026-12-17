@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%">
+  <defs>
+    <linearGradient id="heroGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="50%" stop-color="#1c2541" />
+      <stop offset="100%" stop-color="#0b172a" />
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#0563bb" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0563bb" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="20%" cy="80%" r="40%">
+      <stop offset="0%" stop-color="#00b4d8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#00b4d8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#heroGradient)" />
+  <rect width="1920" height="1080" fill="url(#glow)" />
+  <rect width="1920" height="1080" fill="url(#glow2)" />
+
+  <!-- Geometric Grid & Network Lines -->
+  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+    <line x1="0" y1="180" x2="1920" y2="180" />
+    <line x1="0" y1="360" x2="1920" y2="360" />
+    <line x1="0" y1="540" x2="1920" y2="540" />
+    <line x1="0" y1="720" x2="1920" y2="720" />
+    <line x1="0" y1="900" x2="1920" y2="900" />
+    <line x1="320" y1="0" x2="320" y2="1080" />
+    <line x1="640" y1="0" x2="640" y2="1080" />
+    <line x1="960" y1="0" x2="960" y2="1080" />
+    <line x1="1280" y1="0" x2="1280" y2="1080" />
+    <line x1="1600" y1="0" x2="1600" y2="1080" />
+  </g>
+
+  <!-- Network Nodes -->
+  <g fill="#00b4d8" opacity="0.4">
+    <circle cx="640" cy="360" r="4" />
+    <circle cx="960" cy="540" r="5" />
+    <circle cx="1280" cy="360" r="6" />
+    <circle cx="1600" cy="540" r="4" />
+    <circle cx="1280" cy="720" r="4" />
+  </g>
+  <g stroke="#0563bb" stroke-width="1.5" opacity="0.3" fill="none">
+    <path d="M640 360 L960 540 L1280 360 L1600 540 L1280 720 Z" />
+  </g>
+</svg>

@@ -1,0 +1,347 @@
+{
+  "profile": {
+    "name": "B. Nikhilesh Reddy",
+    "monogram": "BNR",
+    "tagline": "PORTFOLIO · B. NIKHILESH REDDY",
+    "status": "Open to opportunities",
+    "status_active": true,
+    "title": "SAP EWM Consultant & Software Engineer · Collaborating with IFLEON",
+    "bio": "I build and run software end to end: enterprise warehouse logistics, car marketplaces, AI agent kernels, and modern cloud hosting architectures.",
+    "email": "nikhileshreddy2003@gmail.com",
+    "location": "Chennai / Nellore, India (IST)",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/nikhilesh-reddy-519b7a242/",
+      "github": "https://github.com/nikhilesh2003",
+      "ifleon": "https://ifleon.com/"
+    }
+  },
+  "bento": {
+    "greeting": "Hello, I'm",
+    "featured_project": {
+      "tag": "Featured project",
+      "title": "Honest Reps",
+      "description": "Cross-platform gym, strength, cardio, and recovery tracker for Web, Android, and iOS with a 0–100 effort engine and native home screen widgets.",
+      "tech": "Next.js 15 / React Native & Expo / TypeScript / Supabase / Hostinger",
+      "url": "https://honestreps.ifleon.com"
+    },
+    "stats": {
+      "stat1_value": "10+",
+      "stat1_label": "EWM storage & process strategies mastered",
+      "stat2_value": "100%",
+      "stat2_label": "production uptime on Hostinger VPS"
+    },
+    "right_now": {
+      "role": "SAP EWM Consultant & Engineer",
+      "since": "2026"
+    }
+  },
+  "marquee": [
+    "SAP S/4HANA EWM",
+    "Next.js 15",
+    "React Native & Expo",
+    "TypeScript",
+    "Python",
+    "Tailwind CSS",
+    "Hostinger Cloud VPS",
+    "Nginx",
+    "SSH / SFTP",
+    "Agentic AI Workflows",
+    "Claude & OpenAI APIs",
+    "Supabase & PostgreSQL"
+  ],
+  "about": {
+    "p1": "I operate at the intersection of enterprise supply chain execution and modern full-stack software development.",
+    "p2": "I studied computer science and engineering at RMK College of Engineering and Technology, Chennai. As an SAP Extended Warehouse Management (EWM) Consultant on the MEF Middle East Fuji project at Chezzion Consulting Solutions, I architect and configure warehouse storage types, putaway and picking strategies, wave management, and RF-guided terminal execution.",
+    "p3": "Alongside enterprise consulting, I actively build and deploy production web platforms across the IFLEON software ecosystem — including the Preowned Cars Marketplace, Self Drive Cars, and internal sales CRM platforms.",
+    "p4": "My daily engineering workflow incorporates autonomous AI agent kernels (Agent X, LLM tool calling, prompt engineering) and robust cloud web hosting infrastructure (Hostinger Cloud VPS, automated SSH/SFTP deployment pipelines, Nginx reverse proxy, DNS zones, and SSL certificates).",
+    "quick_facts": {
+      "based_in": "Chennai / Nellore, India",
+      "currently": "SAP EWM Consultant & Engineer",
+      "studied": "B.E. Computer Science, RMK",
+      "availability": "Open to opportunities"
+    }
+  },
+  "services": [
+    {
+      "id": "01",
+      "title": "Enterprise Logistics & SAP EWM.",
+      "description": "Configuring warehouse structures in SAP S/4HANA EWM: storage types, bin sectioning, putaway and picking strategies, wave management, physical inventory, and RF terminal workflows.",
+      "tags": [
+        "S/4HANA EWM",
+        "Putaway Strategies",
+        "Picking Search",
+        "Wave Mgmt",
+        "RF Framework"
+      ],
+      "is_highlight": true
+    },
+    {
+      "id": "02",
+      "title": "Full-Stack Web Platforms",
+      "description": "Automotive marketplaces and portals built with Next.js 14 App Router, TypeScript, Tailwind CSS, and Supabase.",
+      "tags": [
+        "Next.js 14",
+        "TypeScript",
+        "Supabase",
+        "Tailwind"
+      ],
+      "is_highlight": false
+    },
+    {
+      "id": "03",
+      "title": "AI & Agentic Workflows",
+      "description": "Autonomous research kernels (Agent X), tool-calling loops, multi-step prompt chains, and Claude / OpenAI / Gemini API integrations.",
+      "tags": [
+        "Agent X",
+        "Claude API",
+        "Gemini",
+        "Tool Calling"
+      ],
+      "is_highlight": false
+    },
+    {
+      "id": "04",
+      "title": "Cloud Hosting & DevOps",
+      "description": "Hostinger Cloud VPS setup, SSH/SFTP deployment automation scripts, Nginx reverse proxy, DNS records, subdomains, and SSL/TLS.",
+      "tags": [
+        "Hostinger VPS",
+        "SSH / SFTP",
+        "Nginx",
+        "DNS"
+      ],
+      "is_highlight": false
+    },
+    {
+      "id": "05",
+      "title": "Database & APIs",
+      "description": "Relational schemas in PostgreSQL, Supabase Row-Level Security (RLS) policies, and backend Python microservices with FastAPI/Flask.",
+      "tags": [
+        "PostgreSQL",
+        "Supabase RLS",
+        "FastAPI",
+        "REST"
+      ],
+      "is_highlight": false
+    }
+  ],
+  "projects": [
+    {
+      "title": "Honest Reps",
+      "tag": "FLAGSHIP PRODUCT · WEB, ANDROID & iOS",
+      "year": "2026 · Live Platform",
+      "url": "https://honestreps.ifleon.com",
+      "description": "Cross-platform gym, strength, cardio, and recovery tracker for Web, Android, and iOS featuring a 0–100 effort engine, native widgets, and social leaderboards.",
+      "tags": [
+        "Next.js 15",
+        "React Native & Expo",
+        "TypeScript",
+        "Supabase",
+        "Android & iOS Widgets"
+      ],
+      "is_banner": true
+    },
+    {
+      "title": "Preowned Cars Marketplace",
+      "tag": "IFLEON PLATFORM · FEATURED",
+      "year": "2026 · Live Platform",
+      "url": "https://preowned-cars-marketplace.ifleon.com",
+      "description": "A modern vehicle discovery and inventory platform connecting preowned car dealerships and buyers with real-time multi-facet filters and responsive design.",
+      "tags": [
+        "Next.js 14",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "Hostinger Cloud"
+      ],
+      "is_banner": true
+    },
+    {
+      "title": "Self Drive Cars",
+      "tag": "IFLEON PLATFORM · 2026",
+      "year": "Live Platform",
+      "url": "https://self-drivecars.ifleon.com",
+      "description": "Self-drive car rental platform with automated dynamic pricing calculation and fleet booking engine.",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Dynamic Rates",
+        "Supabase"
+      ],
+      "is_banner": false
+    },
+    {
+      "title": "CRM-IFLEON",
+      "tag": "INTERNAL PLATFORM · 2026",
+      "year": "Internal Sales CRM",
+      "url": "https://crm.ifleon.com",
+      "description": "Internal enterprise sales and operations CRM for iFleon Technologies with deal stage pipelines, lead tracking, and contact management.",
+      "tags": [
+        "Next.js 14",
+        "PostgreSQL",
+        "Tailwind CSS",
+        "Sales Pipeline"
+      ],
+      "is_banner": false
+    },
+    {
+      "title": "Agent X Autonomous Research Kernel",
+      "tag": "AI RESEARCH · 2026",
+      "year": "Python / AI Engine",
+      "url": "https://github.com/nikhilesh2003",
+      "description": "Autonomous AI research kernel implementing iterative goal formulation, tool-calling execution loops, web scraping, and structured Markdown report synthesis.",
+      "tags": [
+        "Python",
+        "LLM Orchestration",
+        "Autonomous Agents",
+        "Tool Calling"
+      ],
+      "is_banner": true
+    }
+  ],
+  "experience": [
+    {
+      "period": "2026 · Present",
+      "badge": "Now",
+      "role": "SAP EWM Consultant",
+      "company": "Chezzion Consulting Solutions",
+      "project": "MEF Middle East Fuji Project",
+      "bullets": [
+        "Configured end-to-end warehouse structures in SAP S/4HANA EWM, including Storage Types, Storage Sections, Storage Bins, and Activity Areas.",
+        "Implemented customized Inbound and Outbound strategies: Putaway control indicators, Picking storage type search sequences, and Warehouse Order Creation Rules (WOCR).",
+        "Managed Wave Management templates, internal replenishment, and RF (Radio Frequency) guided mobile execution for warehouse operators."
+      ],
+      "is_current": true
+    },
+    {
+      "period": "2025 · 2026",
+      "badge": null,
+      "role": "Software & Cloud Infrastructure Engineer",
+      "company": "IFLEON",
+      "company_url": "https://ifleon.com",
+      "project": "Web Platforms, AI Workflows & Cloud Operations",
+      "bullets": [
+        "Engineered and launched full-scale production platforms: Preowned Cars Marketplace (preowned-cars-marketplace.ifleon.com), Self Drive Cars (self-drivecars.ifleon.com), and internal CRM systems.",
+        "Administered Hostinger Cloud VPS instances, automated continuous deployments via SSH/SFTP scripts, configured Nginx reverse proxies, SSL certificates, and subdomain DNS records.",
+        "Designed and researched autonomous AI agent kernels (Agent X) utilizing Python, tool-calling APIs, and prompt orchestration."
+      ],
+      "is_current": false
+    },
+    {
+      "period": "Education",
+      "badge": null,
+      "role": "B.E. Computer Science & Engineering",
+      "company": "RMK College of Engineering and Technology, Chennai",
+      "project": null,
+      "bullets": [
+        "Strong foundation in Data Structures, Algorithms, Database Systems, Computer Networks, and Software Engineering principles.",
+        "Certified training in SAP Extended Warehouse Management (EWM) through Ecclesiast Training."
+      ],
+      "is_current": false
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages",
+      "count": "8",
+      "is_dark": true,
+      "highlight": [
+        "Python",
+        "TypeScript",
+        "SQL"
+      ],
+      "standard": [
+        "JavaScript (ES6+)",
+        "HTML5 / CSS3",
+        "C",
+        "C++",
+        "Bash / Shell"
+      ]
+    },
+    {
+      "category": "AI & LLM Workflows",
+      "count": "8",
+      "is_dark": false,
+      "highlight": [
+        "Agentic Workflows",
+        "LLM Orchestration"
+      ],
+      "standard": [
+        "Claude API",
+        "OpenAI API",
+        "Gemini API",
+        "Prompt Engineering",
+        "Cursor / AI Coding",
+        "RAG Architectures"
+      ]
+    },
+    {
+      "category": "Cloud Hosting & DevOps",
+      "count": "9",
+      "is_dark": false,
+      "highlight": [
+        "Hostinger Cloud VPS",
+        "SSH & SFTP"
+      ],
+      "standard": [
+        "Nginx Reverse Proxy",
+        "DNS & Subdomains",
+        "LiteSpeed / Apache",
+        "SSL/TLS (Let's Encrypt)",
+        "Deploy Automation",
+        "Git CI/CD",
+        "PM2 Runtime"
+      ]
+    },
+    {
+      "category": "SAP EWM & Logistics",
+      "count": "8",
+      "is_dark": false,
+      "highlight": [
+        "SAP S/4HANA EWM",
+        "Inbound Logistics"
+      ],
+      "standard": [
+        "Outbound Logistics",
+        "Storage Types & Bins",
+        "Putaway Strategies",
+        "Picking Rules",
+        "Wave Management",
+        "Physical Inventory"
+      ]
+    },
+    {
+      "category": "Web & Frontend",
+      "count": "8",
+      "is_dark": true,
+      "highlight": [
+        "Next.js 14 (App Router)",
+        "React",
+        "Tailwind CSS"
+      ],
+      "standard": [
+        "Responsive Layouts",
+        "Component Architecture",
+        "Client State & Hooks",
+        "Vercel Deployment",
+        "Performance Tuning"
+      ]
+    },
+    {
+      "category": "Backend & Databases",
+      "count": "8",
+      "is_dark": false,
+      "highlight": [
+        "PostgreSQL",
+        "Supabase & RLS"
+      ],
+      "standard": [
+        "FastAPI",
+        "Flask",
+        "Node.js / Express",
+        "RESTful APIs",
+        "Schema Design",
+        "JSON & Webhooks"
+      ]
+    }
+  ]
+}
