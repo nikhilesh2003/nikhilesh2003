@@ -29,9 +29,10 @@ Full-Stack & Mobile Developer building clean, fast, cross-platform web and mobil
 ---
 
 ### 🚀 Other Projects
-1. **Visual Cursor using Python**
-2. **Bank Management System**
-3. **YouTube Video Downloader using Python**
+1. **[Personal Portfolio (nikhilesh.ifleon.com)](https://nikhilesh.ifleon.com)** — Personal developer portfolio and project showcase
+2. **Visual Cursor using Python**
+3. **Bank Management System**
+4. **YouTube Video Downloader using Python**
 
 ---
 
@@ -50,5 +51,6 @@ Full-Stack & Mobile Developer building clean, fast, cross-platform web and mobil
 ---
 
 ### 📫 How to Reach Me
-- 📧 [Email](mailto:band21cs016@rmkcet.ac.in)
-- 🌐 [Honest Reps](https://honestreps.ifleon.com)
+- 🌐 **Portfolio:** [nikhilesh.ifleon.com](https://nikhilesh.ifleon.com)
+- 📧 **Email:** [band21cs016@rmkcet.ac.in](mailto:band21cs016@rmkcet.ac.in)
+- 🏋️ **Honest Reps:** [honestreps.ifleon.com](https://honestreps.ifleon.com)
