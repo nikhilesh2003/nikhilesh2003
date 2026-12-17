@@ -1,31 +1,54 @@
 # Hi there, I'm Nikhilesh 👋
 
+Full-Stack & Mobile Developer building clean, fast, cross-platform web and mobile products.
+
+---
+
 ### 💻 About Me
-- 🌱 I’m currently learning Full-Stack Development.
-- 👨‍💻 I’m working on improving my skills in backend and frontend technologies.
-- 🤝 I’m looking to collaborate on open-source projects.
+- 🚀 Creator of **[Honest Reps](https://honestreps.ifleon.com)** — a cross-platform gym, strength, cardio, and recovery tracker for **Web**, **Android**, and **iOS**.
+- 🛠️ Focused on full-stack TypeScript web apps, React Native / Expo mobile apps, PostgreSQL / Supabase backends, and clean minimalist UI/UX.
+- 🤝 Open to collaborating on full-stack, mobile, and open-source projects.
+
+---
+
+### 🏆 Featured Project
+
+#### **[Honest Reps](https://honestreps.ifleon.com)** — Cross-Platform Fitness & Effort Tracker
+- **Web App & Admin Console:** [`honest-reps`](https://github.com/nikhilesh2003/honest-reps) *(Next.js, TypeScript, Tailwind CSS, Supabase, Web Push)*
+- **Mobile App (Android & iOS):** [`honest-reps-mobile`](https://github.com/nikhilesh2003/honest-reps-mobile) *(Expo, React Native, Expo Router, SwiftUI & Glance Home Screen Widgets, Offline-First Sync)*
+- **Highlights:** 0–100 personal effort scoring engine, strength & cardio logging, muscle recovery timelines, 365-day activity heatmap, friends leaderboards, live gym check-in, and native Android & iOS widgets.
+
+---
 
 ### 🛠 Technologies & Tools
-- Languages: HTML, CSS, JavaScript, Python, C++
-- Databases: MySQL
-- Version Control: Git, GitHub
+- **Languages:** TypeScript, JavaScript, Python, C++, SQL, HTML, CSS
+- **Frontend & Mobile:** React, Next.js, React Native, Expo, Tailwind CSS
+- **Backend & Databases:** Supabase, PostgreSQL, MySQL, REST APIs, Row-Level Security (RLS)
+- **Tools & Platforms:** Git, GitHub, EAS Build, Android Studio, Xcode, Push Notifications (FCM / APNs / Web Push)
 
-### 📈 GitHub Stats
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=nikhilesh2003&show_icons=true)
+---
 
-### 📫 How to reach me
-- 📧 [Email](mailto:band21cs016@rmkcet.ac.in)
-- 🌐 [Portfolio](https://your-portfolio-link.com)
+### 🚀 Other Projects
+1. **Visual Cursor using Python**
+2. **Bank Management System**
+3. **YouTube Video Downloader using Python**
+
+---
 
 ### 📜 Certifications
-- Low-Level Payment App Webinar at Scalar
-- Android OS Webinar at Codebind Tech
+- Low-Level Payment App Webinar — Scalar
+- Android OS Webinar — Codebind Tech
 
-### 🚀 Projects
-1. Visual Cursor using Python
-2. Bank Management System
-3. YouTube Video Downloader using Python
+---
 
+### 📈 GitHub Stats
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=nikhilesh2003&show_icons=true&theme=dark" alt="Nikhilesh's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilesh2003&layout=compact&theme=dark" alt="Top Languages" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilesh2003&layout=compact&theme=dark)
+---
 
+### 📫 How to Reach Me
+- 📧 [Email](mailto:band21cs016@rmkcet.ac.in)
+- 🌐 [Honest Reps](https://honestreps.ifleon.com)
